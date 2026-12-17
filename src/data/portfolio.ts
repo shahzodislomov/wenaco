@@ -360,7 +360,7 @@ export const CTF_RESULTS: CtfResult[] = [
   {
     event: "Hack The Box Holmes CTF 2026",
     subtitle: "The Reichenbach Directive",
-    team: "HolyElite · movrax60",
+    team: "Solo",
     handle: "wenaco",
     rank: "136th / 5,637",
     solves: "111 / 111",
@@ -370,7 +370,7 @@ export const CTF_RESULTS: CtfResult[] = [
   {
     event: "HTB Cyber Apocalypse CTF 2026",
     subtitle: "The Salt Crown",
-    team: "HolyElite · movrax60",
+    team: "Solo",
     handle: "wenaco",
     rank: "280th / 6,744",
     solves: "84 / 136",
